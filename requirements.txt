@@ -1,0 +1,20 @@
+# ---- Stage 1 (CPU only): NeuroQuery map library and census ----
+neuroquery>=1.0
+nilearn>=0.10
+nibabel>=5.0
+numpy>=1.24
+scipy>=1.10
+
+# ---- Stage 3 (GPU): LoRA training ----
+torch>=2.2
+transformers>=4.44
+peft>=0.11
+accelerate>=0.30
+einops
+matplotlib>=3.7
+
+# TRIBE v2 is not on PyPI. Install it from source; the runs used this fork:
+#     pip install git+https://github.com/leoseak2/tribev2.git
+# Only needed to REBUILD the WikiText corpus; not needed if you ship the
+# cached JSON, which is the reproducible route:
+#     pip install datasets
