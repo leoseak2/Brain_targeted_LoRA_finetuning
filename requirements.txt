@@ -4,6 +4,8 @@ nilearn>=0.10
 nibabel>=5.0
 numpy>=1.24
 scipy>=1.10
+pandas
+statsmodels
 
 # ---- Stage 3 (GPU): LoRA training ----
 torch>=2.2

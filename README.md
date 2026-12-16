@@ -14,7 +14,9 @@ similar response profiles.
 
 Two machines were used: a Linux workstation (WSL, conda) for the nine predefined maps, the WikiText-2 control, the
 halfway checkpoints and all figures, and a Kubeflow cluster (one A100 GPU) for the 295-map collection, the five
-depression seed adapters, the token-probability scores of the cluster adapters and the rotation control.
+depression seed adapters, the token-probability scores of the cluster adapters and the rotation control. The cluster scripts
+expect this repository at `$PVC/psychllm-scale` (`PVC` defaults to `/scratch`); to run elsewhere, set `PVC` or edit the
+repository path near the top of each script.
 
 ## Layout
 
@@ -117,3 +119,13 @@ on the 0.7 rows. Then, from `paper_code/`:
 
 `paper_stats.py` and `paper_supplementary.py` import from `paper_figures.py`, and `paper_stats_tokenprob.py` imports
 `rsa_logprob.py` from the repository root, so keep the folder structure.
+
+## Questionnaires
+
+PHQ-8 and GAD-7 are in the public domain. The EQ-10 items are reproduced with credit to the Autism Research
+Centre (ARC), University of Cambridge.
+
+## Licence
+
+MIT, with the Commons Clause: the code may be used, modified and shared, but not sold or offered as a paid
+product or service. See `LICENSE`. TRIBE v2 and the Llama 3.2 models are covered by their own licences.

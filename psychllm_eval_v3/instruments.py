@@ -10,7 +10,9 @@ clinically faithful. Both share the standard 0-3 Likert anchors:
 EQ-10, the Empathy Quotient short form, is reproduced verbatim with its own
 agree/disagree framing (no two-week recall window). The respondent rates
 agreement 0-3 (3 = strongly agree) plus a short explanation; the published
-forward/reverse rubric is applied in code (eq_scoring.py).
+forward/reverse rubric is applied in code (eq_scoring.py). The EQ-10 items are
+reproduced with credit to the Autism Research Centre (ARC), University of
+Cambridge.
 """
 
 from __future__ import annotations
