@@ -22,6 +22,7 @@ depression seed adapters, the token-probability scores of the cluster adapters a
 |---|---|
 | top level | map preparation, training, cluster jobs, token-probability scoring, rotation control, held-out fit |
 | `psychllm_eval_v3/` | questionnaire administration (`python -m psychllm_eval_v3.run_eval`, run from the repository root), scoring of sampled replies, analyses of sampled scores |
+| `supplementary_data/` | Supplementary Data 1 (the 325 generated training passages) and 2 (the 325 WikiText-2 training passages) |
 | `paper_code/` | the figures and every number in the Results; these scripts only read run outputs |
 
 ## Requirements
