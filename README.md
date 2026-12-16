@@ -50,6 +50,7 @@ source (see `requirements.txt`). The language models are `meta-llama/Llama-3.2-3
 | | Halfway checkpoints | `halfway_recovery_stats.py` (uses `halfway_compare.py`), `rsa_stepwise.py` |
 | | Training-text control | `corpus_consistency.py` (uses `corpus_compare.py`) |
 | | Five depression seeds | `reconcile_clinical.py` |
+| | Label-meaning and training-loss controls, 295 maps | `rsa_label_control.py`, `label_control_gpu.sh`, `label_loss_tests.py` |
 | | Rotation control | `spin_rotation.py`, `spin_multi.py`, `spin_common.py`, `train_shard_spin.py`, `spin_gpu.sh`, `spin9_gpu.sh`, `analyse_spin.py`, `analyse_spin_multi.py` |
 | 6 Figures and numbers | Main figures, Results numbers, Supplementary figures | `paper_code/paper_figures.py`, `paper_stats.py`, `paper_stats_tokenprob.py` (with `tokenprob_common.py`), `paper_supplementary.py` |
 
@@ -70,6 +71,7 @@ at the fixed temperature; token-probability results are given in the text and in
 | Training-text control | `corpus_consistency.py`; `paper_stats.py` S7; `paper_stats_tokenprob.py` T5 | `brain_targeted_lora_v3_wikitext.py` |
 | Rotation control, nine maps | `analyse_spin_multi.py` | `spin_multi.py`, `train_shard_spin.py`, `train_shard.py` (second instance), `questionnaire_logprob.py`, all run by `spin9_gpu.sh` |
 | Fig. 4 (295 maps: selection, fit, deciles, correspondence, PHQ-8 against GAD-7) | `paper_figures.py`; sampled: `paper_stats.py` S6; token: `paper_stats_tokenprob.py` T6 | `fetch_cogat.py`, `neuroquery_maps.py`, `train_shard.py`, `run_pipeline.sh`, `quick_number_check.py`, `eq_quick_check.py`, `rsa_analysis.py`, `logprob_gpu.sh` |
+| Label-meaning and training-loss controls, 295 maps | sampled: `rsa_label_control.py`, `label_loss_tests.py`; token: `paper_stats_tokenprob.py` T6 | `label_control_gpu.sh` (label embeddings); as Fig. 4 |
 | Rotation control, 295 maps | `analyse_spin.py` | `spin_rotation.py`, `train_shard_spin.py`, `spin_gpu.sh`; second instance from `train_shard.py` |
 | Fig. 5 (halfway checkpoints) | `paper_figures.py`; sampled: `paper_stats.py` S5; token: `paper_stats_tokenprob.py` T4 | `halfway_select.py`, `run_halfway.py`, `stage_with_base.py`, `halfway_recovery_stats.py`, `rsa_stepwise.py` |
 | Supp. Note 1 (prompts) | `paper_supplementary.py` (printed from `patient.py`) | |
